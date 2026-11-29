@@ -1,6 +1,6 @@
-﻿{
+{
   "schemaVersion": 1,
-  "catalogVersion": "1.0.0",
+  "catalogVersion": "1.0.1",
   "packs": [
     {
       "id": "anyxir-1.21.11",
@@ -10,11 +10,11 @@
       "loader": "fabric",
       "loaderVersion": null,
       "packageType": "mods-only",
-      "version": "1.0.0",
-      "fileName": "Anyxir-Modpack-1.21.11-v1.0.0.zip",
-      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.0/Anyxir-Modpack-1.21.11-v1.0.0.zip",
-      "sha256": "35a03addfa47c4fff79d2824f373c063deccc8693a40478a02833b8687e98e7e",
-      "sizeBytes": 80460398
+      "version": "1.0.1",
+      "fileName": "Anyxir-Modpack-1.21.11-v1.0.1.zip",
+      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.1/Anyxir-Modpack-1.21.11-v1.0.1.zip",
+      "sha256": "a8596d6b478927f9f4ccd7d3ec135a4a0aa52475e3a61d9402f6dd4d3160f3ef",
+      "sizeBytes": 80852470
     },
     {
       "id": "anyxir-26.3",
