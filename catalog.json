@@ -1,1 +1,36 @@
 
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "packs": [
+    {
+      "id": "anyxir-1.21.11",
+      "name": "Anyxir's Modpack",
+      "description": "Collection de mods Fabric pour Minecraft 1.21.11.",
+      "minecraftVersion": "1.21.11",
+      "loader": "fabric",
+      "loaderVersion": null,
+      "packageType": "mods-only",
+      "version": "1.0.0",
+      "fileName": "Anyxir-Modpack-1.21.11-v1.0.0.zip",
+      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.0/Anyxir-Modpack-1.21.11-v1.0.0.zip",
+      "sha256": "35a03addfa47c4fff79d2824f373c063deccc8693a40478a02833b8687e98e7e",
+      "sizeBytes": 80460398
+    },
+    {
+      "id": "anyxir-26.3",
+      "name": "Anyxir's Modpack",
+      "description": "Collection de mods Fabric pour Minecraft 26.3.",
+      "minecraftVersion": "26.3",
+      "loader": "fabric",
+      "loaderVersion": null,
+      "packageType": "mods-only",
+      "version": "1.0.0",
+      "fileName": "Anyxir-Modpack-26.3-v1.0.0.zip",
+      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.0/Anyxir-Modpack-26.3-v1.0.0.zip",
+      "sha256": "16eda4f773b7e68cfb70b3c847ca878efbb35a4052b682cfb26058fd90d5b9e9",
+      "sizeBytes": 73483464
+    }
+  ]
+}
+
