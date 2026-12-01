@@ -4,7 +4,7 @@
   "packs": [
     {
       "id": "anyxir-1.21.11",
-      "name": "Anyxir's Modpack",
+      "name": "Anyxir's Instance",
       "description": "Complete Fabric instance for Minecraft 1.21.11.",
       "minecraftVersion": "1.21.11",
       "loader": "fabric",
@@ -18,7 +18,7 @@
     },
     {
       "id": "anyxir-26.3",
-      "name": "Anyxir's Modpack",
+      "name": "Anyxir's Instance",
       "description": "Complete Fabric instance for Minecraft 26.3.",
       "minecraftVersion": "26.3",
       "loader": "fabric",
