@@ -8,8 +8,8 @@ A collection of Minecraft Fabric modpacks maintained by Anyxir and distributed t
 
 | Modpack | Minecraft Version | Mod Loader | Version |
 |---|---|---|---|
-| Anyxir's Modpack | 1.21.11 | Fabric | 1.0.0 |
-| Anyxir's Modpack | 26.3 | Fabric | 1.0.0 |
+| Anyxir's Instance | 1.21.11 | Fabric | 1.0.2 |
+| Anyxir's Instance | 26.3 | Fabric | 1.0.2 |
 
 ## Downloads
 
