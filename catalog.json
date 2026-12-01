@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "1.0.1",
+  "catalogVersion": "1.0.2",
   "packs": [
     {
       "id": "anyxir-1.21.11",
       "name": "Anyxir's Modpack",
-      "description": "Collection de mods Fabric pour Minecraft 1.21.11.",
+      "description": "Complete Fabric instance for Minecraft 1.21.11.",
       "minecraftVersion": "1.21.11",
       "loader": "fabric",
       "loaderVersion": null,
-      "packageType": "mods-only",
-      "version": "1.0.1",
-      "fileName": "Anyxir-Modpack-1.21.11-v1.0.1.zip",
-      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.1/Anyxir-Modpack-1.21.11-v1.0.1.zip",
-      "sha256": "a8596d6b478927f9f4ccd7d3ec135a4a0aa52475e3a61d9402f6dd4d3160f3ef",
-      "sizeBytes": 80852470
+      "packageType": "full-instance",
+      "version": "1.0.2",
+      "fileName": "Anyxir-Instance-1.21.11-v1.0.2.zip",
+      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.2/Anyxir-Instance-1.21.11-v1.0.2.zip",
+      "sha256": "649497b05ba5ee7e8c1f0fd4916b7a2664bb2e78da0b482a9cbc24c1905f70b3",
+      "sizeBytes": 659626232
     },
     {
       "id": "anyxir-26.3",
       "name": "Anyxir's Modpack",
-      "description": "Collection de mods Fabric pour Minecraft 26.3.",
+      "description": "Complete Fabric instance for Minecraft 26.3.",
       "minecraftVersion": "26.3",
       "loader": "fabric",
       "loaderVersion": null,
-      "packageType": "mods-only",
-      "version": "1.0.0",
-      "fileName": "Anyxir-Modpack-26.3-v1.0.0.zip",
-      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.0/Anyxir-Modpack-26.3-v1.0.0.zip",
-      "sha256": "16eda4f773b7e68cfb70b3c847ca878efbb35a4052b682cfb26058fd90d5b9e9",
-      "sizeBytes": 73483464
+      "packageType": "full-instance",
+      "version": "1.0.2",
+      "fileName": "Anyxir-Instance-26.3-v1.0.2.zip",
+      "downloadUrl": "https://github.com/Anyxir/AnyMC-Packs/releases/download/v1.0.2/Anyxir-Instance-26.3-v1.0.2.zip",
+      "sha256": "cddf2c111c7579d5377818937115e9b04ede4cbb2e46b1f01e7f76495cde8f97",
+      "sizeBytes": 463813961
     }
   ]
 }
